@@ -1,5 +1,5 @@
 /* =========================
-   NEXONWEB GLOBAL STYLES
+   ARGALOS GLOBAL STYLES
 ========================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
@@ -391,7 +391,7 @@ button:hover {
 
 
 /* =========================
-   ABOUT PAGE - NEXONWEB
+   ABOUT PAGE - ARGALOS
    Dark Premium System
 ========================= */
 
@@ -531,7 +531,7 @@ button:hover {
 
 
 /* =========================
-   PROJECTS PAGE - NEXONWEB
+   PROJECTS PAGE - ARGALOS
 ========================= */
 
 /* HERO */
@@ -617,6 +617,15 @@ button:hover {
   font-size: 0.75rem;
   margin-right: 5px;
 }
+#construction{
+  display: inline-block;
+  background: rgba(231, 216, 6, 0.911);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  margin-right: 5px;
+}
 
 /* BUTTONS */
 .project-buttons {
@@ -674,7 +683,7 @@ button:hover {
 
 
 /* =========================
-   SKILLS PAGE - NEXONWEB
+   SKILLS PAGE - ARGALOS
 ========================= */
 
 /* HERO */
@@ -809,7 +818,7 @@ button:hover {
 
 
 /* =========================
-   CONTACT PAGE - NEXONWEB
+   CONTACT PAGE - ARGALOS
 ========================= */
 
 /* HERO */
